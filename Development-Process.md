@@ -10,4 +10,7 @@
    devtools::install_github("rstudio/addinexamples", type = "source", force=T)
   ```
 
-4. 
+4. Download the rstudio API package
+  ```r
+   install.packages("rstudioapi", type = "source")
+  ```
